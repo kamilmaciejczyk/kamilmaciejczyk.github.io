@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kamilmaciejczyk.github.io/sitemap.xml
