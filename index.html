@@ -77,8 +77,18 @@ img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50%
 .section{border-top:1px solid var(--rule);align-items:start;grid-template-columns:36% 60%;padding:88px 0}
 h2{font-size:clamp(36px,4vw,60px);letter-spacing:-.065em;line-height:1.02}
 small{display:flex;align-items:center;gap:10px;margin-bottom:16px}
-small:before,.current:before{content:'';display:inline-block;width:25px;height:3px;background:var(--accent)}
-.current:before{width:8px;height:8px;border-radius:50%;margin-right:8px}
+small:before{content:'';display:inline-block;width:25px;height:3px;background:var(--accent)}
+.line{flex-wrap:wrap;gap:6px 16px}
+.line .mono,.timeline .mono{color:var(--muted);letter-spacing:.045em}
+.timeline article{position:relative;padding-left:clamp(20px,2.4vw,36px)}
+.timeline article+article{border:0;margin:0;padding-top:0}
+.timeline article:not(:last-of-type){padding-bottom:42px}
+.timeline article:not(:last-of-type):after{content:'';position:absolute;left:5px;top:18px;height:100%;width:1px;background:var(--rule)}
+.timeline article:before{content:'';position:absolute;left:0;top:13px;width:11px;height:11px;border-radius:50%;background:#888881;box-shadow:0 0 0 5px #f8f7f2;z-index:1}
+.timeline article:first-child:before{background:var(--accent)}
+.timeline h4{line-height:1.28;margin:14px 0 5px}
+.timeline .under{margin-left:clamp(20px,2.4vw,36px)}
+@media(max-width:600px){.line{display:grid}.timeline h3{font-size:28px}.timeline h4{font-size:19px}}
 h3{font-size:32px;line-height:1.2;letter-spacing:-.045em}
 h4{font-size:21px;letter-spacing:-.025em;margin:6px 0 14px}
 article+article{border-top:1px solid var(--rule);padding-top:26px;margin-top:26px}
@@ -132,18 +142,27 @@ h2{font-size:39px;margin-bottom:32px}small{margin-bottom:9px}
 </section>
 <section class="section wrap" id="experience">
 <h2><small>01</small>Experience</h2>
-<div>
-<article><div class="line"><h3>Oracle</h3><span class="mono current">Current</span></div>
+<div class="timeline">
+<article><div class="line"><h3>Oracle</h3><span class="mono"><time datetime="2023-01">Jan 2023</time> – Present</span></div>
 <h4>Java &amp; Angular Team Lead</h4>
-<p>I manage the engineers who develop our microservices. I coordinate their work, guide technical decisions and contribute to development in Java and Angular.</p>
+<p>I joined Oracle as a Java Developer. I now lead the team that builds our microservices, guide technical decisions and write code in Java and Angular.</p>
 <ul>
 <li><b>System integration</b> I connect enterprise applications using AS4 for business messaging, REST and SOAP for web services, and JMS for asynchronous communication.</li>
 <li><b>Performance</b> I implemented performance improvements across the microservices my team develops.</li>
 <li><b>Releases</b> I designed the application release process and work with CI/CD pipelines to automate builds and deployments.</li>
 <li><b>Cloud administration</b> I administer Oracle Cloud Infrastructure (OCI) for my organization.</li>
 </ul></article>
-<article><div class="line"><h3>Asseco</h3><span class="mono">Previously</span></div>
-<p>Enterprise software development</p></article>
+<article>
+<h3>Asseco Poland</h3>
+<h4>Software Developer</h4>
+<div class="mono"><time datetime="2022-07">Jul 2022</time> – <time datetime="2023-01">Jan 2023</time></div>
+<h4>Junior Software Developer</h4>
+<div class="mono"><time datetime="2021-06">Jun 2021</time> – <time datetime="2022-07">Jul 2022</time></div>
+</article>
+<article>
+<div class="line"><h3>Aviation Service</h3><span class="mono"><time datetime="2020-09">Sep 2020</time> – <time datetime="2020-10">Oct 2020</time></span></div>
+<h4>Apprentice</h4>
+</article>
 <a class="under" href="https://www.linkedin.com/in/kamilmaciejczyk1999/">Full work history on LinkedIn <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 11 11 1M2 1H11V10"/></svg></a>
 </div></section>
 <div class="dark">
